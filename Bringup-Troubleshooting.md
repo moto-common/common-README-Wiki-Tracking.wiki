@@ -7,10 +7,4 @@ Your issue lies within the DTBO or DTB images from your kernel, the bootloader f
 Your issue lies with userspace kernel or Android itself. Something is causing a kernel panic which you can debug by using the pstore logging system. Immediately after the restart, boot into your build's recovery or a working TWRP image and check the following path `/sys/fs/pstore` for log files. If they are absent make sure pstorefs is mounted like so, `mount -t pstore pstore /sys/fs/pstore` and check again. If still absent, [this](https://github.com/kdrag0n/proton_zf6/commit/8670ac1d4db61dc3ae9a8616ba5495af2f2f74cf) kernel commit may help.
 
 * Your device hangs on the Motorola first stage logo, see example below
-Congratulations, odds are you have reached Android userspace and the Graphics HALs are dead. Your choices are to check for ADB availability or force a reboot and check pstore. Another method would be to use a logger daemon like this one,
-`service logger /system/bin/logcat -b all -D -f /metadata/boot_log.txt
-    class main
-    user root
-    group root system
-    disabled
-    oneshot`
+Congratulations, odds are you have reached Android userspace and the Graphics HALs are dead. Your choices are to check for ADB availability or force a reboot and check pstore. Another method would be to use a logger daemon like this [one](https://github.com/moto-common/common-README-Wiki-Tracking/raw/main/logger.rc)
