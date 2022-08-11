@@ -2,7 +2,9 @@ So you are bringing up a new device or redoing a bringup for a existing device a
 
 * Your device immediately restart on the Motorola first stage logo, see example below
 
-Your issue lies within the DTBO or DTB images from your kernel, the bootloader fails to locate, validate or apply the DTBO image on top of the DTB image. You can check the validity of the DTBO image using the ufdt_apply_overlay program located [here](https://github.com/MotorolaMobilityLLC/readme/raw/master/ufdt_apply_overlay_MMI-QPRS30.80-58-3/ufdt_apply_overlay)
+Your issue lies within the DTBO or DTB images from your kernel, the bootloader fails to locate, validate or apply the DTBO image on top of the DTB image.
+
+You can check the validity of the DTBO image using the ufdt_apply_overlay program located [here](https://github.com/MotorolaMobilityLLC/readme/raw/master/ufdt_apply_overlay_MMI-QPRS30.80-58-3/ufdt_apply_overlay)
 
 * Your device restarts after around 10-30 seconds on the Motorola first stage logo, see example below
 
@@ -12,4 +14,6 @@ Immediately after the restart, boot into your build's recovery or a working TWRP
 
 * Your device hangs on the Motorola first stage logo, see example below
 
-Congratulations, odds are you have reached Android userspace and the Graphics HALs are dead. Your choices are to check for ADB availability or force a reboot and check pstore. Another method would be to use a logger daemon like this [one](https://github.com/moto-common/common-README-Wiki-Tracking/raw/main/logger.rc)
+Congratulations, odds are you have reached Android userspace and the Graphics HALs are dead.
+
+Your choices are to check for ADB availability or force a reboot and check pstore. Another method would be to use a logger daemon like this [one](https://github.com/moto-common/common-README-Wiki-Tracking/raw/main/logger.rc)
