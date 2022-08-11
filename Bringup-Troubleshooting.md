@@ -1,4 +1,4 @@
-### So you are bringing up a new device or redoing a bringup for a existing device and encountering issues? Your solution may be here
+### So you are bringing up a new device or redoing a bringup for a existing device and encountering issues? Your solution may be here...
 
 * Your device immediately restart on the Motorola first stage logo, see example below
 
